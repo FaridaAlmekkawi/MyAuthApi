@@ -1,4 +1,4 @@
- Ignore Visual Studio files
+# Ignore Visual Studio files
 .vs/
 *.user
 *.suo
